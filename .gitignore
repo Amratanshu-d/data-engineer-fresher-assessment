@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Generated output (reproducible by running 03_clean_song_plays.py)
+song_plays_cleaned.csv
+
+# OS files
+.DS_Store
+Thumbs.db
