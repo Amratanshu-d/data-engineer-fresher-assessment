@@ -122,4 +122,4 @@ This prints a before/after cleaning summary to the console and writes
 
 ## Author
 
-[Your Name]
+Amratanshu Dwivedi
